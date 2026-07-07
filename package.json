@@ -1,0 +1,17 @@
+{
+  "name": "chatgpt-task-scheduler",
+  "version": "1.0.0",
+  "description": "MCP task scheduler prototype (Node.js port)",
+  "type": "module",
+  "main": "app/mcp_server.js",
+  "scripts": {
+    "start": "node app/mcp_server.js",
+    "inspect": "npx @modelcontextprotocol/inspector node app/mcp_server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
